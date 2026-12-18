@@ -50,8 +50,5 @@
 
 <img src="./assets/title-socials.svg" alt="my socials" width="100%" />
 
-[![X](https://img.shields.io/badge/X-@deviverrr-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/deviverrr)
-[![Instagram](https://img.shields.io/badge/Instagram-@deviverrr-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/deviverrr)
-[![X](https://img.shields.io/badge/X-@nekudev-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nekudev)
 [![X](https://img.shields.io/badge/X-@vevier-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/vevier)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deviverwork@gmail.com)
