@@ -10,7 +10,7 @@
 
 <img src="./assets/title-arsenal.svg" alt="arsenal" width="100%" />
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,go,lua,cs,cpp,rust,java,react,nextjs,flutter,tailwind,nodejs,postgres,docker,linux,unity,godot&theme=dark" alt="arsenal icons" width="100%" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,go,lua,cs,c,cpp,rust,java,react,nextjs,flutter,tailwind,nodejs,postgres,docker,linux,unity,godot&theme=dark" alt="arsenal icons" width="100%" />
 
 <img src="./assets/title-stats.svg" alt="stats" width="100%" />
 
